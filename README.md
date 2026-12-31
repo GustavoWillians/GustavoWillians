@@ -33,16 +33,6 @@
 
 ---
 
-## Featured Projects
-
-- [**calculadora-financeira**](https://github.com/GustavoWillians/calculadora-financeira) — Full-stack personal finance desktop application built with Python, SQL, and Docker to replace complex spreadsheets with structured expense, card, and goal tracking.
-- [**Projeto-camera-on**](https://github.com/GustavoWillians/Projeto-camera-on) — Real-time computer vision tool in Python using OpenCV and Transformer models to analyze and describe camera frames.
-- [**moneyControl**](https://github.com/GustavoWillians/moneyControl) — Lightweight personal income and expense tracker written in Python and SQLite.
-- [**API-Usage-Project**](https://github.com/GustavoWillians/API-Usage-Project) — External REST API integration showcase built with JavaScript.
-- [**projeto-integrador**](https://github.com/GustavoWillians/projeto-integrador) — Community relief web platform aligned with UN SDGs (2, 4, 6, 13) built for Rio Grande do Sul flood support.
-
----
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guswillians/)
